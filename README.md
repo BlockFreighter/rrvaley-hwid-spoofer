@@ -4,12 +4,12 @@
 
 **Clean Hardware ID · One-Click Spoof · Backup & Restore · Auto-Update · All Games**
 
-[![Website](https://img.shields.io/badge/website-rrvaley.forum-ff2d55?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rrvaley.forum/#spoofer)
-[![Price](https://img.shields.io/badge/price-100%25%20free-00e676?style=for-the-badge)](https://rrvaley.forum/#spoofer)
-[![Version](https://img.shields.io/badge/version-v1.0.0-ff2d55?style=for-the-badge)](https://rrvaley.forum/#spoofer)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%2064--bit-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://rrvaley.forum/#spoofer)
+[![Website](https://img.shields.io/badge/website-rrvaley.mom-ff2d55?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rrvaley.mom/#spoofer)
+[![Price](https://img.shields.io/badge/price-100%25%20free-00e676?style=for-the-badge)](https://rrvaley.mom/#spoofer)
+[![Version](https://img.shields.io/badge/version-v1.0.0-ff2d55?style=for-the-badge)](https://rrvaley.mom/#spoofer)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%2064--bit-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://rrvaley.mom/#spoofer)
 
-[![Download RRValey Spoofer free](https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD%20SPOOFER%20FREE-rrvaley.forum-ff2d55?style=for-the-badge&labelColor=070405)](https://rrvaley.forum/#spoofer)
+[![Download RRValey Spoofer free](https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD%20SPOOFER%20FREE-rrvaley.mom-ff2d55?style=for-the-badge&labelColor=070405)](https://rrvaley.mom/#spoofer)
 
 `Free` · `No key` · `No payment` · `Auto-update` · `Backup & Restore`
 
@@ -23,7 +23,7 @@
 
 No scripts. No manual registry edits. No Windows reinstall. Run the loader, press **Spoof**, reboot — and play on a clean hardware ID.
 
-🌐 **Official page & free download:** **[rrvaley.forum/#spoofer](https://rrvaley.forum/#spoofer)**
+🌐 **Official page & free download:** **[rrvaley.mom/#spoofer](https://rrvaley.mom/#spoofer)**
 
 > The spoofer is free and keyless. Never pay anyone for access — if a site asks for money, it is not the official source.
 
@@ -47,7 +47,7 @@ No scripts. No manual registry edits. No Windows reinstall. Run the loader, pres
 
 **System requirements:** Windows 10 / 11, 64-bit · latest version v1.0.0
 
-⬇️ **Direct download page:** [rrvaley.forum/#spoofer](https://rrvaley.forum/#spoofer)
+⬇️ **Direct download page:** [rrvaley.mom/#spoofer](https://rrvaley.mom/#spoofer)
 
 ## Coverage — built for every HWID ban
 
@@ -73,7 +73,7 @@ No. The spoofer changes the identifiers in place and keeps your files, apps and 
 
 ### Will it work after a game update?
 
-The loader checks for updates automatically. If a game changes its detection, install the latest build from [rrvaley.forum/#spoofer](https://rrvaley.forum/#spoofer).
+The loader checks for updates automatically. If a game changes its detection, install the latest build from [rrvaley.mom/#spoofer](https://rrvaley.mom/#spoofer).
 
 ### Can I restore my original IDs?
 
@@ -97,8 +97,8 @@ The loader is unsigned, so security software may flag it as a false positive. Ad
 
 ## Links
 
-- 🌐 **RRValey Spoofer page:** [rrvaley.forum/#spoofer](https://rrvaley.forum/#spoofer)
-- ⬇️ **Free download:** [rrvaley.forum/#spoofer](https://rrvaley.forum/#spoofer)
+- 🌐 **RRValey Spoofer page:** [rrvaley.mom/#spoofer](https://rrvaley.mom/#spoofer)
+- ⬇️ **Free download:** [rrvaley.mom/#spoofer](https://rrvaley.mom/#spoofer)
 - 🎮 **Coverage:** any game with HWID bans · **Platform:** Windows 10 / 11 (64-bit)
 
 ---
